@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,207 +10,208 @@
     <link rel="stylesheet" href="css/custom.css">
 </head>
 <body class="container">
-    <nav class="row bg-dark p-3">
-        <div class="col text-white">
-            🚗 Locadora de Veiculos
+    <nav class="nave row p-3 d-flex align-items-center">
+        <div class="d-flex align-items-center col text-white">
+           <img class=""  width="100px" src="img/Gemini_Generated_Image_9ofjeh9ofjeh9ofj-removebg-preview.png" alt="">
+           <h1>VALHALLA</h1>
         </div>
         <div class="col text-end">
             <a href="dashboard.html" class="btn btn-outline-light">Dashboard</a>
-            <a href="veiculos.html" class="btn btn-outline-light">Veiculos</a>
+            <a href="veiculos.html" class="btn btn-outline-light">Peças</a>
             <a href="clientes.html" class="btn btn-outline-light">Clientes</a>
             <a href="vendas.html" class="btn btn-outline-light">Vendas</a>
             <a href="index.html" class="btn btn-outline-light">Sair</a>
         </div>
     </nav>
 
-    <div class="d-flex justify-content-between align-items-center">
-        <h2 class="mt-3">Veiculos</h2>
+    <div class="text-white d-flex justify-content-between align-items-center">
+        <h2 class="mt-3">Peças de PC</h2>
         <div>
             <a href="#add-veiculo" 
-               data-bs-toggle="offcanvas" class="btn btn-dark">Novo Veiculo</a>
+               data-bs-toggle="offcanvas" class="btn btn-outline-light">Nova Peça</a>
         </div>
     </div>
 
-    <div id="add-veiculo" class="offcanvas offcanvas-start">
+    <div id="add-veiculo" class="offcanvas offcanvas-start bg-body-secondary">
         <div class="offcanvas-header">
-            <h5 class="offcanvas-title">
-                Novo Veiculo
+            <h5 class="offcanvas-title text-white">
+                Nova Peça
             </h5>
         </div>
         <div class="offcanvas-body">
             <form action="">
-                <label for="placa">Placa</label>
+                <label for="placa" class="text-white">Código/SKU</label>
                 <input type="text" id="placa" 
                        placeholder="Digite aqui" 
                        class="form-control mb-3">
 
-                <label for="marca">Marca</label>
+                <label for="marca" class="text-white">Categoria</label>
                 <select name="" id="marca" class="form-select mb-3">
                     <option selected value=""> -- Selecione -- </option>
-                    <option>Chevrolet</option>
-                    <option>Fiat</option>
-                    <option>Toyota</option>
-                    <option>VolksWagen</option>
-                    <option>Ford</option>
+                    <option>Processador (CPU)</option>
+                    <option>Placa de Vídeo (GPU)</option>
+                    <option>Memória RAM</option>
+                    <option>Armazenamento (SSD/HDD)</option>
+                    <option>Placa Mãe</option>
                 </select>
 
-                <label for="modelo">Modelo</label>
+                <label for="modelo" class="text-white">Modelo</label>
                 <select name="" id="modelo" class="form-select mb-3">
                     <option selected value=""> -- Selecione -- </option>
-                    <option>Celta</option>
-                    <option>Classic</option>
-                    <option>Gol</option>
-                    <option>Fusca</option>
-                    <option>EcoSport</option>
+                    <option>i5-12400F</option>
+                    <option>RTX 4060</option>
+                    <option>DDR4 3200Mhz</option>
+                    <option>SSD NVMe 1TB</option>
+                    <option>B660M</option>
                 </select>
 
                 
                 
-                <label for="ano">Ano</label>
+                <label for="ano" class="text-white">Preço</label>
                 <input type="number" id="ano" 
-                       class="form-control mb-3">
+                       class="form-control mb-3" placeholder="R$ 0,00">
 
                     
-                <button class="btn btn-dark w-100">
+                <button class="btn btn-primary w-100">
                     PRONTO
                 </button>
             </form>
         </div>
     </div>
 
-    <hr>
-    <section class="card card-body">
+    <hr class="text-white">
+    <section class="card card-body bg-body-tertiary">
         
-        <table class="table table-hover table-striped">
-            <thead class="table-dark">
+        <table class="table table-hover table-striped table-dark">
+            <thead class="table-light">
                 <tr>
                     <th>#ID</th>
-                    <th>Placa</th>
-                    <th>Marca</th>
+                    <th>SKU</th>
+                    <th>Categoria</th>
                     <th>Modelo</th>
-                    <th>Ano</th>
+                    <th>Preço</th>
                     <th>Ações</th>
                 </tr>
             </thead>
             <tbody>
                 <tr>
                     <td>1</td>
-                    <td> PNO-8745 </td>
-                    <td> Chevrolet </td>
-                    <td> Celta </td>
-                    <td> 2010 </td>
+                    <td> PC-8745 </td>
+                    <td> Processador </td>
+                    <td> i5-12400F </td>
+                    <td> R$ 850 </td>
                     <td>
-                        <button class="btn btn-sm btn-warning">Editar</button>
+                        <button class="btn btn-sm btn-primary">Editar</button>
                         <button class="btn btn-sm btn-danger">Excluir</button>
                     </td>
                 </tr>
                 <tr>
-                    <td>1</td>
-                    <td> PNO-8745 </td>
-                    <td> Chevrolet </td>
-                    <td> Celta </td>
-                    <td> 2010 </td>
+                    <td>2</td>
+                    <td> VG-4060 </td>
+                    <td> Placa de Vídeo </td>
+                    <td> RTX 4060 </td>
+                    <td> R$ 2.500 </td>
                     <td>
-                        <button class="btn btn-sm btn-warning">Editar</button>
+                        <button class="btn btn-sm btn-primary">Editar</button>
                         <button class="btn btn-sm btn-danger">Excluir</button>
                     </td>
                 </tr>
                 <tr>
-                    <td>1</td>
-                    <td> PNO-8745 </td>
-                    <td> Chevrolet </td>
-                    <td> Celta </td>
-                    <td> 2010 </td>
+                    <td>3</td>
+                    <td> RA-3200 </td>
+                    <td> Memória RAM </td>
+                    <td> DDR4 3200Mhz </td>
+                    <td> R$ 200 </td>
                     <td>
-                        <button class="btn btn-sm btn-warning">Editar</button>
+                        <button class="btn btn-sm btn-primary">Editar</button>
                         <button class="btn btn-sm btn-danger">Excluir</button>
                     </td>
                 </tr>
                 <tr>
-                    <td>1</td>
-                    <td> PNO-8745 </td>
-                    <td> Chevrolet </td>
-                    <td> Celta </td>
-                    <td> 2010 </td>
+                    <td>4</td>
+                    <td> SS-1TB </td>
+                    <td> Armazenamento </td>
+                    <td> SSD NVMe 1TB </td>
+                    <td> R$ 350 </td>
                     <td>
-                        <button class="btn btn-sm btn-warning">Editar</button>
+                        <button class="btn btn-sm btn-primary">Editar</button>
                         <button class="btn btn-sm btn-danger">Excluir</button>
                     </td>
                 </tr>
                 <tr>
-                    <td>1</td>
-                    <td> PNO-8745 </td>
-                    <td> Chevrolet </td>
-                    <td> Celta </td>
-                    <td> 2010 </td>
+                    <td>5</td>
+                    <td> MB-660 </td>
+                    <td> Placa Mãe </td>
+                    <td> B660M </td>
+                    <td> R$ 700 </td>
                     <td>
-                        <button class="btn btn-sm btn-warning">Editar</button>
+                        <button class="btn btn-sm btn-primary">Editar</button>
                         <button class="btn btn-sm btn-danger">Excluir</button>
                     </td>
                 </tr>
                 <tr>
-                    <td>1</td>
-                    <td> PNO-8745 </td>
-                    <td> Chevrolet </td>
-                    <td> Celta </td>
-                    <td> 2010 </td>
+                    <td>6</td>
+                    <td> PC-8746 </td>
+                    <td> Processador </td>
+                    <td> Ryzen 5 5600X </td>
+                    <td> R$ 900 </td>
                     <td>
-                        <button class="btn btn-sm btn-warning">Editar</button>
+                        <button class="btn btn-sm btn-primary">Editar</button>
                         <button class="btn btn-sm btn-danger">Excluir</button>
                     </td>
                 </tr>
                 <tr>
-                    <td>1</td>
-                    <td> PNO-8745 </td>
-                    <td> Chevrolet </td>
-                    <td> Celta </td>
-                    <td> 2010 </td>
+                    <td>7</td>
+                    <td> VG-3060 </td>
+                    <td> Placa de Vídeo </td>
+                    <td> RTX 3060 </td>
+                    <td> R$ 1.800 </td>
                     <td>
-                        <button class="btn btn-sm btn-warning">Editar</button>
+                        <button class="btn btn-sm btn-primary">Editar</button>
                         <button class="btn btn-sm btn-danger">Excluir</button>
                     </td>
                 </tr>
                 <tr>
-                    <td>1</td>
-                    <td> PNO-8745 </td>
-                    <td> Chevrolet </td>
-                    <td> Celta </td>
-                    <td> 2010 </td>
+                    <td>8</td>
+                    <td> RA-3600 </td>
+                    <td> Memória RAM </td>
+                    <td> DDR4 3600Mhz </td>
+                    <td> R$ 250 </td>
                     <td>
-                        <button class="btn btn-sm btn-warning">Editar</button>
+                        <button class="btn btn-sm btn-primary">Editar</button>
                         <button class="btn btn-sm btn-danger">Excluir</button>
                     </td>
                 </tr>
                 <tr>
-                    <td>1</td>
-                    <td> PNO-8745 </td>
-                    <td> Chevrolet </td>
-                    <td> Celta </td>
-                    <td> 2010 </td>
+                    <td>9</td>
+                    <td> SS-500GB </td>
+                    <td> Armazenamento </td>
+                    <td> SSD SATA 500GB </td>
+                    <td> R$ 180 </td>
                     <td>
-                        <button class="btn btn-sm btn-warning">Editar</button>
+                        <button class="btn btn-sm btn-primary">Editar</button>
                         <button class="btn btn-sm btn-danger">Excluir</button>
                     </td>
                 </tr>
                 <tr>
-                    <td>1</td>
-                    <td> PNO-8745 </td>
-                    <td> Chevrolet </td>
-                    <td> Celta </td>
-                    <td> 2010 </td>
+                    <td>10</td>
+                    <td> MB-550 </td>
+                    <td> Placa Mãe </td>
+                    <td> B550M </td>
+                    <td> R$ 600 </td>
                     <td>
-                        <button class="btn btn-sm btn-warning">Editar</button>
+                        <button class="btn btn-sm btn-primary">Editar</button>
                         <button class="btn btn-sm btn-danger">Excluir</button>
                     </td>
                 </tr>
                 <tr>
-                    <td>1</td>
-                    <td> PNO-8745 </td>
-                    <td> Chevrolet </td>
-                    <td> Celta </td>
-                    <td> 2010 </td>
+                    <td>11</td>
+                    <td> PS-650W </td>
+                    <td> Fonte </td>
+                    <td> 650W 80 Plus </td>
+                    <td> R$ 450 </td>
                     <td>
-                        <button class="btn btn-sm btn-warning">Editar</button>
+                        <button class="btn btn-sm btn-primary">Editar</button>
                         <button class="btn btn-sm btn-danger">Excluir</button>
                     </td>
                 </tr>

@@ -1,4 +1,8 @@
 html, body {
     height: 100%;
-    background-color: #DEDEDE;
+    background-color: #010729;
+}
+
+.nave{
+    background-color: rgba(0, 35, 65, 0.788);
 }
